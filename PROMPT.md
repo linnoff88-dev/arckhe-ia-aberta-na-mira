@@ -3,7 +3,7 @@
 Cole no Claude Code ou no Codex, aberto numa pasta sua. Troque só o que está entre `<` e `>`.
 
 ```
-Leia o repositório https://github.com/inematds/ia-aberta-na-mira (README.md, dados.json, tendencias.json e PLAYBOOK.md).
+Leia o repositório https://github.com/linnoff88-dev/arckhe-ia-aberta-na-mira (README.md, dados.json, tendencias.json e PLAYBOOK.md).
 
 1. Baixe o kit numa pasta minha e rode `python3 testes/test_kit.py`. Se algum teste falhar, pare e me mostre.
 2. Me faça, uma por uma, as 8 perguntas do plano B (estão em textos/pt.json, na parte "plano_b").

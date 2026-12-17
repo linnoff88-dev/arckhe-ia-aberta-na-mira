@@ -88,7 +88,7 @@ Confira: a saída → `dados.json: 52 semanas de tokens, 52 de código, 4 labora
 Objetivo: os scripts que desenham, cobram as datas, fazem o plano B e testam. 🧠 você
 
 ```bash
-git clone https://github.com/inematds/ia-aberta-na-mira.git ../kit
+git clone https://github.com/linnoff88-dev/arckhe-ia-aberta-na-mira.git ../kit
 cp ../kit/graficos.py ../kit/plano_b.py ../kit/conferir.py .
 cp ../kit/testes/test_kit.py testes/
 cp ../kit/exemplos/*.json exemplos/
@@ -117,7 +117,7 @@ Objetivo: título de cada gráfico = a conclusão em uma frase; "o que mostra" e
 Prompt (copie):
 
 ```
-Leia dados.json e escreva textos/pt.json no mesmo formato do kit inematds/ia-aberta-na-mira
+Leia dados.json e escreva textos/pt.json no mesmo formato do kit linnoff88-dev/ia-aberta-na-mira
 (chaves ui, meses, rotulos, graficos, plano_b). Regras: frases curtas, termo explicado no primeiro uso
 (token, pesos abertos, preço efetivo); só números que existem em dados.json; datas absolutas (09/11/2026);
 "conclusao" igual à de dados.json; projeto de lei não é lei; conflito de interesse só como fatos lado a lado.
@@ -129,7 +129,7 @@ Confira: `python3 -m unittest testes.test_kit.Kit.test_02_numeros_dos_textos_pt_
 ### Passo 6. EN e ES
 Objetivo: os mesmos textos em inglês e espanhol, com as mesmas chaves e os mesmos decimais. 🤖 tradutor
 
-Traduza o JSON inteiro de uma vez (chaves iguais, números iguais; EN com ponto decimal e datas "Nov 9, 2026"; ES com vírgula). No INEMA usamos o tradutor central `inema-traduz`; fora dele, use a sua IA com o mesmo pedido.
+Traduza o JSON inteiro de uma vez (chaves iguais, números iguais; EN com ponto decimal e datas "Nov 9, 2026"; ES com vírgula). No ARCKHÉ AI usamos o tradutor central `arckhe-traduz`; fora dele, use a sua IA com o mesmo pedido.
 
 Confira: `python3 testes/test_kit.py` → `test_03` e `test_04` passam
 

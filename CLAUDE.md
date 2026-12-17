@@ -1,12 +1,12 @@
 # CLAUDE.md: ia-aberta-na-mira
 
-- Autor de todo commit: `inematds <inematds@gmail.com>` (author e committer).
+- Autor de todo commit: `linnoff88-dev <linnoff88-dev@gmail.com>` (author e committer).
 - Antes de commitar: `python3 graficos.py && python3 testes/test_kit.py` (10 OK).
 - Número só entra por `dados.json`, com fonte, trecho e data. Não achou, fica vazio: nunca estimar nem completar.
 - Medido, projeto de lei, fala e fato são coisas diferentes. TRACE Act é projeto, não lei.
 - Conflito de interesse só como fatos lado a lado, com fonte. Nunca acusar.
 - Não citar o autor do vídeo de referência. Não recomendar baixar ou rodar modelo sem explicar o custo de máquina.
-- Mudou texto em PT, mudar em EN e ES (tradutor central `inema-traduz`).
+- Mudou texto em PT, mudar em EN e ES (tradutor central `arckhe-traduz`).
 
 ## Self-learning
 

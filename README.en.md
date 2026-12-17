@@ -1,6 +1,6 @@
 # Open models in the crosshairs
 
-[![Open models in the crosshairs](guia/assets/banner-en.jpg)](https://inematds.github.io/ia-aberta-na-mira/guia/en/)
+[![Open models in the crosshairs](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ia-aberta-na-mira/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -12,7 +12,7 @@ Educational content. A bill is a proposal and has no force of law. No one here i
 
 ## 📖 Guide
 
-Read the chart explanations and build your Plan B in your browser at **https://inematds.github.io/ia-aberta-na-mira/guia/en/**
+Read the chart explanations and build your Plan B in your browser at **https://linnoff88-dev.github.io/arckhe-ia-aberta-na-mira/guia/en/**
 
 <!-- VIDEO: entra o explicavideo do projeto quando publicado -->
 
@@ -20,13 +20,13 @@ Read the chart explanations and build your Plan B in your browser at **https://i
 
 Open Claude Code or Codex in a folder of your own and paste in the prompt from [PROMPT.md](PROMPT.md). The AI downloads the kit, runs the tests, builds your Plan B from your answers, and shows which signs you can already check.
 
-**Just want to read?** The [guide](https://inematds.github.io/ia-aberta-na-mira/guia/en/) works in your browser without any installation.
+**Just want to read?** The [guide](https://linnoff88-dev.github.io/arckhe-ia-aberta-na-mira/guia/en/) works in your browser without any installation.
 
 **Want to build your own?** [PLAYBOOK.md](PLAYBOOK.md) takes you from an empty folder to a working kit.
 
 ## In practice: where to download
 
-There is no installer: the kit is a folder of files. The repository is **https://github.com/inematds/ia-aberta-na-mira**. If you don't want to install anything, read it all in the [guide](https://inematds.github.io/ia-aberta-na-mira/guia/en/), including the Plan B questions and how much each answer counts.
+There is no installer: the kit is a folder of files. The repository is **https://github.com/linnoff88-dev/arckhe-ia-aberta-na-mira**. If you don't want to install anything, read it all in the [guide](https://linnoff88-dev.github.io/arckhe-ia-aberta-na-mira/guia/en/), including the Plan B questions and how much each answer counts.
 
 ## The 7 charts
 
@@ -59,7 +59,7 @@ Sources include OpenRouter, *State of AI 2026* (data through Nov 30, 2026, https
 Requires Python 3.9 or later and uses only the standard library. It runs without an internet connection or AI.
 
 ```bash
-git clone https://github.com/inematds/ia-aberta-na-mira.git
+git clone https://github.com/linnoff88-dev/arckhe-ia-aberta-na-mira.git
 cd ia-aberta-na-mira
 
 python3 graficos.py                          # light and dark SVGs plus a page in saida/pt, saida/en, and saida/es
@@ -116,10 +116,10 @@ The tests check that every chart has a source with a URL and date, every number 
 
 ## Continue
 
-[Conta da IA](https://github.com/inematds/conta-da-ia) · [Estrada 2036](https://github.com/inematds/estrada-2036)
+[Conta da IA](https://github.com/linnoff88-dev/conta-da-ia) · [Estrada 2036](https://github.com/linnoff88-dev/estrada-2036)
 
 ## License
 
 The code and text use the [MIT](LICENSE) license. The data comes from the sources listed in `dados.json`. OpenRouter's data comes from *State of AI 2026* (https://openrouter.ai/state-of-ai/2026) and is cited in each chart.
 
-Free online at [inema.club](https://inema.club).
+Free online at [arckhe](https://arckhe).

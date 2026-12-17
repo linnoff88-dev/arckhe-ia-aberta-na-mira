@@ -1,6 +1,6 @@
 # La IA abierta en la mira
 
-[![La IA abierta en la mira](guia/assets/banner-es.jpg)](https://inematds.github.io/ia-aberta-na-mira/guia/es/)
+[![La IA abierta en la mira](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ia-aberta-na-mira/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -12,7 +12,7 @@ Contenido educativo. Un proyecto de ley no es una ley. Aquí no se acusa a nadie
 
 ## 📖 Guía
 
-Consulta los gráficos explicados y el plan B en el navegador en **https://inematds.github.io/ia-aberta-na-mira/guia/es/**
+Consulta los gráficos explicados y el plan B en el navegador en **https://linnoff88-dev.github.io/arckhe-ia-aberta-na-mira/guia/es/**
 
 <!-- VIDEO: entra o explicavideo do projeto quando publicado -->
 
@@ -20,13 +20,13 @@ Consulta los gráficos explicados y el plan B en el navegador en **https://inema
 
 Abre Claude Code o Codex en una carpeta tuya y pega la instrucción de [PROMPT.md](PROMPT.md). La IA descarga el kit, ejecuta las pruebas, arma tu plan B con tus respuestas y te muestra qué señales ya puedes verificar.
 
-**¿Solo quieres leer?** La [guía](https://inematds.github.io/ia-aberta-na-mira/guia/es/) funciona en el navegador, sin instalar nada.
+**¿Solo quieres leer?** La [guía](https://linnoff88-dev.github.io/arckhe-ia-aberta-na-mira/guia/es/) funciona en el navegador, sin instalar nada.
 
 **¿Quieres construir el tuyo?** El [PLAYBOOK.md](PLAYBOOK.md) te lleva de una carpeta vacía al kit listo.
 
 ## En la práctica: dónde descargarlo
 
-No hay instalador: el kit es una carpeta de archivos. El repositorio es **https://github.com/inematds/ia-aberta-na-mira**. Si no quieres instalar nada, lee todo en la [guía](https://inematds.github.io/ia-aberta-na-mira/guia/es/), incluidas las preguntas del plan B y cuánto pesa cada respuesta.
+No hay instalador: el kit es una carpeta de archivos. El repositorio es **https://github.com/linnoff88-dev/arckhe-ia-aberta-na-mira**. Si no quieres instalar nada, lee todo en la [guía](https://linnoff88-dev.github.io/arckhe-ia-aberta-na-mira/guia/es/), incluidas las preguntas del plan B y cuánto pesa cada respuesta.
 
 ## Los 7 gráficos
 
@@ -59,7 +59,7 @@ Las fuentes son OpenRouter, *State of AI 2026* (datos hasta el 30/11/2026, https
 Se requiere Python 3.9 o posterior y solo se usa la biblioteca estándar. Funciona sin internet y sin IA.
 
 ```bash
-git clone https://github.com/inematds/ia-aberta-na-mira.git
+git clone https://github.com/linnoff88-dev/arckhe-ia-aberta-na-mira.git
 cd ia-aberta-na-mira
 
 python3 graficos.py                          # SVG claro y oscuro + página en saida/pt, saida/en y saida/es
@@ -116,10 +116,10 @@ Quién hace cada paso — 🧠 persona · ⚙️ script · 🤖 IA (Claude Code 
 
 ## Continúa
 
-[Conta da IA](https://github.com/inematds/conta-da-ia) · [Estrada 2036](https://github.com/inematds/estrada-2036)
+[Conta da IA](https://github.com/linnoff88-dev/conta-da-ia) · [Estrada 2036](https://github.com/linnoff88-dev/estrada-2036)
 
 ## Licencia
 
 El código y los textos tienen licencia [MIT](LICENSE). Los datos provienen de las fuentes citadas en `dados.json`. Los de OpenRouter vienen de *State of AI 2026* (https://openrouter.ai/state-of-ai/2026) y se citan en cada gráfico.
 
-Gratis en [inema.club](https://inema.club), directamente en internet.
+Gratis en [arckhe](https://arckhe), directamente en internet.

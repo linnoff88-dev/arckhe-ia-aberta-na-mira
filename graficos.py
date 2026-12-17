@@ -21,10 +21,10 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parent
 LINGUAS = ("pt", "en", "es")
 LARGO, ESTREITO = 760, 350
-# a = abertos (amarelo INEMA) · b = Anthropic/Claude (coral) · n = os outros (cinza)
+# a = abertos (amarelo ARCKHÉ AI) · b = Anthropic/Claude (coral) · n = os outros (cinza)
 CORES = {
-    "claro": {"--g-a": "#a16207", "--g-b": "#e11d48", "--g-n": "#b4b7c4", "--g-t": "#1a1a22", "--g-m": "#5b5b68", "--g-l": "#e1e3ea", "--g-s": "#ffffff"},
-    "escuro": {"--g-a": "#FACC15", "--g-b": "#FB7185", "--g-n": "#5d5d6e", "--g-t": "#e9e9ee", "--g-m": "#9a9aa6", "--g-l": "#272730", "--g-s": "#0c0c10"},
+    "claro": {"--g-a": "#AA85B1", "--g-b": "#e11d48", "--g-n": "#b4b7c4", "--g-t": "#1a1a22", "--g-m": "#5b5b68", "--g-l": "#e1e3ea", "--g-s": "#ffffff"},
+    "escuro": {"--g-a": "#FACC15", "--g-b": "#FB7185", "--g-n": "#5d5d6e", "--g-t": "#e8e6e0", "--g-m": "#9a97a8", "--g-l": "#26263a", "--g-s": "#0a0a14"},
 }
 ESTILO = """
 .cg text{font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-size:13px;fill:var(--g-m)}
@@ -35,13 +35,13 @@ ESTILO = """
 .cg .g{stroke:var(--g-l);stroke-width:1}.cg .ref{stroke:var(--g-m);stroke-width:1;stroke-dasharray:4 4}
 .cg .pt{stroke:var(--g-s);stroke-width:2}.cg .cx{fill:none;stroke:var(--g-l);stroke-width:1.5}
 """
-PAGINA = """body{margin:0 auto;max-width:860px;padding:24px 16px;background:#0c0c10;color:#e9e9ee;font:16px/1.6 system-ui,sans-serif}
+PAGINA = """body{margin:0 auto;max-width:860px;padding:24px 16px;background:#0a0a14;color:#e8e6e0;font:16px/1.6 system-ui,sans-serif}
 a{color:#FACC15}h1{font-family:Sora,system-ui,sans-serif}h2{font-size:1.25rem;line-height:1.35;margin:.4rem 0}
-.cg-art{border-top:1px solid #272730;padding:28px 0}.cg-tipo{display:inline-block;border:1px solid #9a9aa6;border-radius:99px;padding:0 10px;font-size:.8rem;color:#9a9aa6;margin-right:6px}
-.cg-sub,.cg-fonte,.cg-un{color:#9a9aa6;font-size:.92rem}.cg-leg span{margin-right:16px;font-size:.92rem}.cg-leg i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.cg-art{border-top:1px solid #26263a;padding:28px 0}.cg-tipo{display:inline-block;border:1px solid #9a97a8;border-radius:99px;padding:0 10px;font-size:.8rem;color:#9a97a8;margin-right:6px}
+.cg-sub,.cg-fonte,.cg-un{color:#9a97a8;font-size:.92rem}.cg-leg span{margin-right:16px;font-size:.92rem}.cg-leg i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
 .cg-leg i.a{background:var(--g-a)}.cg-leg i.b{background:var(--g-b)}.cg-leg i.z{background:var(--g-n)}
 .cg-e{display:none}@media(max-width:620px){.cg-l{display:none}.cg-e{display:block}}
-table{border-collapse:collapse;margin:8px 0;font-size:.9rem}td,th{border:1px solid #272730;padding:3px 8px;text-align:left}"""
+table{border-collapse:collapse;margin:8px 0;font-size:.9rem}td,th{border:1px solid #26263a;padding:3px 8px;text-align:left}"""
 
 
 def ler(nome):

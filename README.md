@@ -1,6 +1,6 @@
 # IA aberta na mira
 
-[![IA aberta na mira](guia/assets/banner.jpg)](https://inematds.github.io/ia-aberta-na-mira/guia/)
+[![IA aberta na mira](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ia-aberta-na-mira/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -12,7 +12,7 @@ Conteúdo educativo. Projeto de lei não é lei. Ninguém aqui é acusado de nad
 
 ## 📖 Guia
 
-Os gráficos explicados e o plano B, no navegador: **https://inematds.github.io/ia-aberta-na-mira/guia/**
+Os gráficos explicados e o plano B, no navegador: **https://linnoff88-dev.github.io/arckhe-ia-aberta-na-mira/guia/**
 
 <!-- VIDEO: entra o explicavideo do projeto quando publicado -->
 
@@ -20,13 +20,13 @@ Os gráficos explicados e o plano B, no navegador: **https://inematds.github.io/
 
 Abra o Claude Code ou o Codex numa pasta sua e cole o pedido do [PROMPT.md](PROMPT.md). A IA baixa o kit, roda os testes, faz o seu plano B com as suas respostas e mostra quais sinais já dá para conferir.
 
-**Quer só ler?** O [guia](https://inematds.github.io/ia-aberta-na-mira/guia/) funciona no navegador, sem instalar nada.
+**Quer só ler?** O [guia](https://linnoff88-dev.github.io/arckhe-ia-aberta-na-mira/guia/) funciona no navegador, sem instalar nada.
 
 **Quer construir o seu?** O [PLAYBOOK.md](PLAYBOOK.md) vai da pasta vazia ao kit pronto.
 
 ## Na prática: onde baixar
 
-Não há instalador: o kit é uma pasta de arquivos. O repositório é **https://github.com/inematds/ia-aberta-na-mira**. Quem não quer instalar nada lê tudo no [guia](https://inematds.github.io/ia-aberta-na-mira/guia/), inclusive as perguntas do plano B e o peso de cada resposta.
+Não há instalador: o kit é uma pasta de arquivos. O repositório é **https://github.com/linnoff88-dev/arckhe-ia-aberta-na-mira**. Quem não quer instalar nada lê tudo no [guia](https://linnoff88-dev.github.io/arckhe-ia-aberta-na-mira/guia/), inclusive as perguntas do plano B e o peso de cada resposta.
 
 ## Os 7 gráficos
 
@@ -59,7 +59,7 @@ Fontes: OpenRouter, *State of AI 2026* (dados até 30/11/2026, https://openroute
 Pré-requisito: Python 3.9 ou mais novo, só com a biblioteca padrão. Roda sem internet e sem IA.
 
 ```bash
-git clone https://github.com/inematds/ia-aberta-na-mira.git
+git clone https://github.com/linnoff88-dev/arckhe-ia-aberta-na-mira.git
 cd ia-aberta-na-mira
 
 python3 graficos.py                          # SVG claro e escuro + página em saida/pt, saida/en e saida/es
@@ -116,10 +116,10 @@ Quem faz: 🧠 pessoa · ⚙️ script · 🤖 IA (Claude Code ou Codex)
 
 ## Continue
 
-[Conta da IA](https://github.com/inematds/conta-da-ia) · [Estrada 2036](https://github.com/inematds/estrada-2036)
+[Conta da IA](https://github.com/linnoff88-dev/conta-da-ia) · [Estrada 2036](https://github.com/linnoff88-dev/estrada-2036)
 
 ## Licença
 
 Código e textos: [MIT](LICENSE). Os dados são das fontes citadas em `dados.json`; os do OpenRouter vêm do *State of AI 2026* (https://openrouter.ai/state-of-ai/2026) e são citados em cada gráfico.
 
-Grátis no [inema.club](https://inema.club), direto na internet.
+Grátis no [arckhe](https://arckhe), direto na internet.
